@@ -17,7 +17,8 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "prepublishOnly": "pnpm run build"
+    "prepublishOnly": "pnpm run build",
+    "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
     "@everybenefits/shared": "github:everybenefits/pulse-shared#v0.1.0"
